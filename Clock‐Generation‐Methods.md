@@ -37,7 +37,7 @@ end
 ✔ Explicit initialization
 ---
 
-🔄 3. Using repeat Block (Limited Cycles)
+## 🔄 3. Using repeat Block (Limited Cycles)
 ```verilog
 `timescale 1ns/1ps
 reg clk = 0;
@@ -52,7 +52,7 @@ end
 ✔ Useful for simulation testing
 ---
 
-🔁 4. Using for Loop
+## 🔁 4. Using for Loop
 ```verilog
 `timescale 1ns/1ps
 reg clk = 0;
@@ -69,7 +69,7 @@ end
 ✔ Similar to repeat
 ---
 
-🔁 5. Using while Loop
+## 🔁 5. Using while Loop
 ```verilog
 `timescale 1ns/1ps
 reg clk = 0;
