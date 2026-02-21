@@ -1,4 +1,4 @@
-# ⏱ TIMESCALE PREREQUISITES
+# ⏱ TIMESCALE PREREQUISITES IN VERILOG
 
 Before generating clocks in Verilog, it is important to understand **timescale** and the order of time units.  
 
